@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 16970b8b7a81ef0439e18bb15e25b5f3, type: 3}
+  m_Name: IslandConfig
+  m_EditorClassIdentifier: 
+  islands:
+  - islandID: 1
+    islandName: "3\xD73\u5C9B\u5C7F"
+    size: {x: 3, y: 3, z: 3}
+    modelPrefabName: Island3
+    airSpace: 4
+  - islandID: 2
+    islandName: "5\xD75\u5C9B\u5C7F"
+    size: {x: 5, y: 3, z: 5}
+    modelPrefabName: Island5
+    airSpace: 4
+  - islandID: 3
+    islandName: "6\xD76\u5C9B\u5C7F"
+    size: {x: 6, y: 3, z: 6}
+    modelPrefabName: Island6
+    airSpace: 4
+  - islandID: 4
+    islandName: "8\xD78\u5C9B\u5C7F"
+    size: {x: 8, y: 3, z: 8}
+    modelPrefabName: Island8
+    airSpace: 4
+  - islandID: 5
+    islandName: "9\xD79\u5C9B\u5C7F"
+    size: {x: 9, y: 3, z: 9}
+    modelPrefabName: Island9
+    airSpace: 4

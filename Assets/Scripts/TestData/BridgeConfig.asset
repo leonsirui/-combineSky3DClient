@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f2fb83596d86ce34b80b55ceee13bc97, type: 3}
+  m_Name: BridgeConfig
+  m_EditorClassIdentifier: 
+  bridges:
+  - bridgeID: 201
+    bridgeName: "\u76F4\u8DEF"
+    modelPrefabName: Model_bridge_zhidao
+  - bridgeID: 202
+    bridgeName: "\u8F6C\u89D2"
+    modelPrefabName: Model_bridge_zhuanjiao
+  - bridgeID: 203
+    bridgeName: "\u5341\u5B57\u8DEF\u53E3"
+    modelPrefabName: Model_bridge_shizilukou
+  - bridgeID: 204
+    bridgeName: "\u659C\u5761"
+    modelPrefabName: Model_bridge_xiepo

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f8b1ae4ef4aab2d42aefca5d5dd218d5, type: 3}
+  m_Name: BuildingConfig
+  m_EditorClassIdentifier: 
+  buildings:
+  - buildingID: 101
+    buildingName: "\u8857\u673A\u5385"
+    size: {x: 3, y: 3}
+    modelPrefabName: Model_building_jiemi
+    functionType: 1
+  - buildingID: 102
+    buildingName: "\u5496\u5561\u5385"
+    size: {x: 3, y: 3}
+    modelPrefabName: Model_building_kafei
+    functionType: 2
+  - buildingID: 103
+    buildingName: "\u5929\u6587\u53F0"
+    size: {x: 3, y: 3}
+    modelPrefabName: Model_building_tianwen
+    functionType: 2
